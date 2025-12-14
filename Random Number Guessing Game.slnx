@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Random Number Guessing Game/Random Number Guessing Game.vcxproj" />
+</Solution>
